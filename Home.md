@@ -1,4 +1,4 @@
-# How to deploy
+# How to deploy Website
 
 1. Clone to local
 2. Make changes
